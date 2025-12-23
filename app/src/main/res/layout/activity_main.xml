@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Решение уравнения ax + b = 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/et_a"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите коэффициент a"
+        android:inputType="numberDecimal|numberSigned" />
+
+    <EditText
+        android:id="@+id/et_b"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите коэффициент b"
+        android:layout_marginTop="10dp"
+        android:inputType="numberDecimal|numberSigned" />
+
+    <Button
+        android:id="@+id/btn_solve"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Решить"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
